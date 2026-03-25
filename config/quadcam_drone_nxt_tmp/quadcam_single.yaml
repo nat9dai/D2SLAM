@@ -9,9 +9,9 @@ image0_topic: "/oak_ffc_4p/assemble_image"
 
 is_compressed_images: 0
 
-imu_freq: 500
-image_freq: 20
-frame_step: 3
+imu_freq: 250
+image_freq: 30
+frame_step: 1
 
 #Camera configuration
 camera_configuration: 3  #STEREO_PINHOLE = 0, STEREO_FISHEYE = 1, PINHOLE_DEPTH = 2, FOURCORNER_FISHEYE = 3
@@ -94,8 +94,8 @@ remove_base_when_margin_remote: 2
 #  set to 0 those measurements (which on a landmark's baseFrame is not been removed) will be ignore.
 
 #feature tracker parameters
-max_cnt: 50            # max feature number in feature tracking
-max_superpoint_cnt: 50 # max feature extraction by superpoint //oringal super 150
+max_cnt: 150            # max feature number in feature tracking
+max_superpoint_cnt: 150 # max feature extraction by superpoint //oringal super 150
 max_solve_cnt: 200
 check_essential: 0
 enable_lk_optical_flow: 1 #enable lk opticalflow featuretrack to enhance ego-motion estimation.
@@ -116,7 +116,7 @@ ransacReprojThreshold: 10.0
 enable_search_local_aera: 1
 search_local_max_dist: 0.05
 parallex_thres: 0.006  #original 0.012
-knn_match_ratio: 0.8 #This apply to superpoint feature track & loop clouse detection.
+knn_match_ratio: 0.9 #This apply to superpoint feature track & loop clouse detection. 0.8
 
 #CNN
 cnn_engine: 0 # 0 use onnx; 1 use tensorrt raw engine
@@ -150,10 +150,10 @@ superpoint_config:
 
 
 #xuhao quadcam
-acc_n: 0.1          # accelerometer measurement noise standard deviation. #0.2   0.04
+acc_n: 0.1          # accelerometer measurement noise standard deviation. #0.1   0.04
 gyr_n: 0.05         # gyroscope measurement noise standard deviation.     #0.05  0.004
-acc_w: 0.002         # accelerometer bias random work noise standard deviation.  #0.002
-gyr_w: 0.0004       # gyroscope bias random work noise standard deviation.     #4.0e-5
+acc_w: 0.002        # accelerometer bias random work noise standard deviation.  #0.002
+gyr_w: 0.0004       # gyroscope bias random work noise standard deviation.     #0.0004
 g_norm: 9.805         # gravity magnitude
 
 # X 
